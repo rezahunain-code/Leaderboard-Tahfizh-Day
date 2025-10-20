@@ -1,0 +1,7 @@
+project_id = "lrsuxknrysrrnptzlbkj"
+
+[functions.verify-class-code]
+verify_jwt = false
+
+[functions.update-score]
+verify_jwt = false
