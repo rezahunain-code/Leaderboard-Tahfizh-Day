@@ -44,7 +44,7 @@ const Hero = () => {
 
           {/* Main Title */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-4 drop-shadow-lg lg:leading-snug md:leading-snug leading-snug">
-            Leaderoard <br/>
+            Leaderboard <br/>
             Tahfizh Day
           </h1>
           
