@@ -137,6 +137,7 @@ INSERT INTO public.participants (name, class_code) VALUES
   ('Ghaziyah Noura Kharisma', '3C-2025'),
   ('Kaamilah Resyakila Shafiyyah', '3C-2025'),
   ('Katya Zahratul Jannah', '3C-2025'),
+  ('Khadijah Azzahra', '3C-2025'),
   ('Khansa Qatrunnada', '3C-2025'),
   ('Maryam Imani Tsabit', '3C-2025'),
   ('Nada Adeeva Arayka', '3C-2025'),
